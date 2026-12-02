@@ -20,7 +20,7 @@ public class UI : MonoBehaviour
 
     void Start()
     {
-        debugUI(false);
+        //debugUI(false);
         
     }
     void Update()
