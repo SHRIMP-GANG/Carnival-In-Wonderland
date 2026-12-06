@@ -19,6 +19,8 @@ public class PlayerController : MonoBehaviour
     private PlayerState currentState = PlayerState.IDLE;
     public string currentStateStr;
 
+    private const float walkSpeed = 5.0f;
+    private const float sprintSpeed = 8.0f;
 
     private Camera cam;
     private Headbob hb;
@@ -37,12 +39,12 @@ public class PlayerController : MonoBehaviour
 
         if (currentState == PlayerState.SPRINT)
         {
-
-            movementSpeed = 8.0f;
+            
+            movementSpeed = sprintSpeed;
         }
         else
         {
-
+            movementSpeed = walkSpeed;
             if (stamina < 1.0f)
             {
 
