@@ -14,8 +14,7 @@ public class VelveteenAI : MonoBehaviour
     private State state;
 
     private float timer = 0f;
-    private Vector3 startPos = new Vector3(12.37f, 0f, -16.7f);
-
+    [SerializeField] private Vector3 startPos = new Vector3(12.37f, 0f, -16.7f);
 
     public bool randomSpawn()
     {
@@ -82,7 +81,7 @@ public class VelveteenAI : MonoBehaviour
 
         timer += Time.deltaTime;
 
-        // Debug.Log("timer: " + timer + " deltaTime: " + Time.deltaTime);
+        Debug.Log("timer: " + timer + " deltaTime: " + Time.deltaTime);
 
         if (timer >= timerLimit)
         {

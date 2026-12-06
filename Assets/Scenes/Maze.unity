@@ -14726,7 +14726,7 @@ GameObject:
   - component: {fileID: 861081181}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25971,7 +25971,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1522020809}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 04d4cf3d171ed6188bad43b5e03038d7, type: 3}
   m_Name: 
@@ -28333,7 +28333,7 @@ MonoBehaviour:
   m_OverrideTileSize: 0
   m_TileSize: 256
   m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.31
+  m_VoxelSize: 1.5
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: d8053906a06f70c44ace7ad8cd9d5f19, type: 2}
   m_BuildHeightMesh: 0
@@ -34528,16 +34528,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2133069875}
   serializedVersion: 2
-
-  m_LocalRotation: {x: -0, y: 0.9987759, z: -0, w: 0.049465027}
-  m_LocalRotation: {x: -0, y: 0.99999523, z: -0, w: 0.0030955868}
-  m_LocalRotation: {x: -0, y: 0.81573105, z: -0, w: 0.57843137}
+  m_LocalRotation: {x: 0, y: 0.94359434, z: -0, w: -0.33110383}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1522020810}
-  m_LocalEulerAnglesHint: {x: 0, y: -452.9, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2133069877
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34600,7 +34597,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1101718575, guid: b3fcde3dc21d3aa4aa4226b0a5a4acd5, type: 3}
+  m_Sprite: {fileID: 413099310, guid: b3fcde3dc21d3aa4aa4226b0a5a4acd5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
