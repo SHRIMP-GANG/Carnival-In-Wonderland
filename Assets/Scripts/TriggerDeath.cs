@@ -9,10 +9,14 @@ public class TriggerDeath : MonoBehaviour
         if (other.CompareTag("Player"))
         {
 
+
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             SceneManager.LoadScene("DeathScreen");
         }
+        //Cursor.lockState = CursorLockMode.None;
+        //Cursor.visible = true;
+        //SceneManager.LoadScene("DeathScreen");
     }
 
 }

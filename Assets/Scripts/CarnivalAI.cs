@@ -1,6 +1,8 @@
+using System;
 using UnityEditor.Purchasing;
 using UnityEngine;
 using UnityEngine.AI;
+using Random = UnityEngine.Random;
 
 public class CarnivalAI : MonoBehaviour
 {
@@ -36,6 +38,7 @@ public class CarnivalAI : MonoBehaviour
         {
             randomTargets[i] = randomTargetParent.transform.GetChild(i).gameObject;
         }
+        randomizeTarget();
     }
 
     // Update is called once per frame
@@ -51,7 +54,7 @@ public class CarnivalAI : MonoBehaviour
             state = State.CHASING;
         }
 
-        if (transform.position == target.transform.position)
+        else if (transform.position == target.transform.position)
         {
             randomizeTarget();
             if (state != State.SEARCHING)
@@ -92,7 +95,8 @@ public class CarnivalAI : MonoBehaviour
 
     private void randomizeTarget()
     {
-        agent.SetDestination(randomTargets[Random.Range(0, randomTargets.Length)].transform.position);
+        target.transform.position = randomTargets[Random.Range(0, randomTargets.Length)].transform.position;
+        //agent.SetDestination(randomTargets[Random.Range(0, randomTargets.Length)].transform.position);
     }
 
 }
