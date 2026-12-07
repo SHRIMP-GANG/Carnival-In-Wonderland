@@ -18,20 +18,20 @@ MonoBehaviour:
   speed: 5.5
   frameList:
   - sprites:
-    - {fileID: 1534130537, guid: c21d9209f8ca58f4d95fc79bd14e55ef, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
     - {fileID: -1240740626, guid: c21d9209f8ca58f4d95fc79bd14e55ef, type: 3}
     - {fileID: 0}
     - {fileID: 0}
     - {fileID: 0}
+    - {fileID: 1534130537, guid: c21d9209f8ca58f4d95fc79bd14e55ef, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
   - sprites:
-    - {fileID: 1417650652, guid: c21d9209f8ca58f4d95fc79bd14e55ef, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
-    - {fileID: 0}
     - {fileID: 177164417, guid: c21d9209f8ca58f4d95fc79bd14e55ef, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 1417650652, guid: c21d9209f8ca58f4d95fc79bd14e55ef, type: 3}
     - {fileID: 0}
     - {fileID: 0}
     - {fileID: 0}
