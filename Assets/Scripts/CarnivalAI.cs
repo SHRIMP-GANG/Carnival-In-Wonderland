@@ -21,8 +21,8 @@ public class CarnivalAI : MonoBehaviour
     public GameObject randomTargetParent;
     private GameObject[] randomTargets;
 
-    public float searchSpeed=2.5f;
-    public float chaseSpeed=5f;
+    public float searchSpeed = 3f;
+    public float chaseSpeed = 7f;
 
     public bool debugRay = false;
 
@@ -31,6 +31,7 @@ public class CarnivalAI : MonoBehaviour
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+        agent.speed = searchSpeed;
         
         int childCount = randomTargetParent.transform.childCount;
         randomTargets = new GameObject[childCount];
@@ -53,8 +54,8 @@ public class CarnivalAI : MonoBehaviour
             }
             state = State.CHASING;
         }
-
-        else if (transform.position == target.transform.position)
+        //transform.position.x == target.transform.position.x && transform.position.z == target.transform.position.z
+        else if (Vector3.Distance(transform.position, target.transform.position) < 1)
         {
             randomizeTarget();
             if (state != State.SEARCHING)
