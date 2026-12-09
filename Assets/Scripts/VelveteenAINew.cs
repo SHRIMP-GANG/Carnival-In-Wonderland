@@ -8,6 +8,10 @@ public class VelveteenAINew : MonoBehaviour
 
     public GameObject target;
 
+    public GameObject target_1;
+    public GameObject target_2;
+    public GameObject target_3;
+
     public SpriteRenderer actor;
 
     public Collider body;
@@ -33,6 +37,25 @@ public class VelveteenAINew : MonoBehaviour
         {
 
             return false;
+        }
+    }
+
+    public void randomTarget()
+    {
+
+        int randomInt = Random.Range(1, 4);
+
+        switch (randomInt)
+        {
+            case 1:
+                target = target_1;
+                break;
+            case 2:
+                target = target_2;
+                break;
+            case 3:
+                target = target_3;
+                break;
         }
     }
 
@@ -71,6 +94,7 @@ public class VelveteenAINew : MonoBehaviour
 
                 if (state == State.DESPAWNED)
                 {
+                    randomTarget();
 
                     state = State.SPAWNED;
 
