@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   speakerName: Terabithia
   lines:
-  - "Oh! Hiya! Sorry, it\u2019s been a longgg time since I\u2019ve last seen anyone around here! You need to get out of here, there\u2019s monsters wandering around, and they don\u2019t prove to be very friendly. One of them is slow but if he sees you make a run for it! And when you hear the bells chime, get out of the way! The other one hops around so fast, you might get trampled! I wish you luck! "
+  - "Oh! Hiya! Sorry, it\u2019s been a longgg time since I\u2019ve last seen anyone around here! You need to get out of here, there\u2019s monsters wandering around, and they don\u2019t prove to be very friendly. One of them is slow but if he sees you make a run for it! And when you hear the bells, get out of the way! The other one hops around so fast, you might get trampled! Good luck! (Space to Continue)"
   - Keep on going!
   choices: []

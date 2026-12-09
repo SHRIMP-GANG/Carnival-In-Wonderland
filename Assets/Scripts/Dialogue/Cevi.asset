@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   speakerName: Cevi
   lines:
-  - Right... Left... One of these directions will lead the way out.... The show shoudn't have gone like this...
+  - Right... Left... One of these directions will lead the way out.... The show shoudn't have gone like this... (Space to Continue)
   - I'msorry.
   choices: []
