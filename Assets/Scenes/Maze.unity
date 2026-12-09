@@ -15249,7 +15249,6 @@ GameObject:
   - component: {fileID: 861081175}
   - component: {fileID: 861081180}
   - component: {fileID: 861081181}
-  - component: {fileID: 861081182}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -15420,18 +15419,6 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &861081182
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 861081174}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6f728c265e63e1e4787ec8fd19d66874, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Intercator
 --- !u!1001 &861711050
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -29974,7 +29961,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1746194179}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.058293972, z: -0, w: 0.9982995}
+  m_LocalRotation: {x: -0, y: -0.09175565, z: -0, w: 0.99578154}
   m_LocalPosition: {x: 0, y: 2.83, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -35985,7 +35972,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2117481643}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.0481142, z: -0, w: 0.9988418}
+  m_LocalRotation: {x: -0, y: -0.17223226, z: -0, w: 0.9850564}
   m_LocalPosition: {x: 42.17646, y: 0, z: 60.80416}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -36262,7 +36249,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2133069875}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.22823736, z: -0, w: 0.9736055}
+  m_LocalRotation: {x: 0, y: 0.9639137, z: -0, w: -0.2662151}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -36331,7 +36318,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1249199677, guid: f3e146abf94eb7147974b299f83f1cbe, type: 3}
+  m_Sprite: {fileID: 1032329598, guid: f3e146abf94eb7147974b299f83f1cbe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

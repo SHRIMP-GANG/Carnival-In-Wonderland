@@ -1,9 +1,9 @@
 using System.Collections;
 using TMPro;
-using UnityEditor.Search;
+
 using UnityEngine;
 using UnityEngine.UI;
-using static UnityEditor.Rendering.MaterialUpgrader;
+
 public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance;
