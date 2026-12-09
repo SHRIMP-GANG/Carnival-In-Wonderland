@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEditor;
 using UnityEngine.EventSystems;
 
 public class PlayerController : MonoBehaviour
