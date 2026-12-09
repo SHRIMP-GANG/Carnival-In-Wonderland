@@ -3,7 +3,7 @@ using UnityEngine;
 public class CameraControllerTesting : MonoBehaviour
 {
 
-    public float sens = 2f;
+    public float sens = 0.8f;
     public float xRotation = 0f;
     public float yRotation = 0f;
 
