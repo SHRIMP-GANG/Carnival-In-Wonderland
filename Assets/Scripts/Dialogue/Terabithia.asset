@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c04ab4533d1080b4e902afc1ab1dc679, type: 3}
-  m_Name: TDialogue
+  m_Name: Terabithia
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   speakerName: Terabithia
   lines:
