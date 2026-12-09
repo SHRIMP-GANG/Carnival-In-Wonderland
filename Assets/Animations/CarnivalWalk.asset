@@ -15,7 +15,7 @@ MonoBehaviour:
   animName: New Actor Animation
   animType: 1
   animMode: 1
-  speed: 2
+  speed: 2.37
   frameList:
   - sprites:
     - {fileID: 1032329598, guid: f3e146abf94eb7147974b299f83f1cbe, type: 3}

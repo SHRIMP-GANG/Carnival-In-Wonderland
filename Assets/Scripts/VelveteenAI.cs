@@ -1,4 +1,4 @@
-using UnityEditor.Purchasing;
+
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -7,6 +7,7 @@ public class VelveteenAI : MonoBehaviour
     private NavMeshAgent agent;
     public GameObject player;
     public GameObject target;
+    public AudioSource warningSFX;
 
     public SpriteRenderer actor;
 
@@ -65,6 +66,9 @@ public class VelveteenAI : MonoBehaviour
     void Start()
     {
 
+        warningSFX = GetComponent<AudioSource>();
+        //warningSFX.Play(); To be placed somewhere, I dont really understand Velveteen
+        
         agent = GetComponent<NavMeshAgent>();
 
         actor = GetComponentInChildren<SpriteRenderer>();
